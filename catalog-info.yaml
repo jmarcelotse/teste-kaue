@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: kauetheman
+  description: teste pra mostrar pra galera
+  annotations:
+    github.com/project-slug: undefined/undefined
+  tags:
+    - aws
+    - s3
+    - terraform
+spec:
+  type: s3-bucket
+  lifecycle: production
+  owner: group:default/team-data
